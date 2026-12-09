@@ -1,12 +1,12 @@
 {
   "moi_truong":     "staging",
-  "nhanh":          "staging",
-  "commit":         "b6000ecc00eba68623a4e7aef341036eb3a693b0",
-  "commit_ngan":    "b6000ec",
+  "nhanh":          "main",
+  "commit":         "0a38d9bdd1c84945c96e0a59dcd15b815c6c5552",
+  "commit_ngan":    "0a38d9b",
   "nhan_phien_ban": "snapshot",
   "cong":           "8101",
-  "nguoi_day":      "caotv1512",
-  "thoi_diem":      "01/12/2026 20:00:40",
-  "thoi_diem_iso":  "2026-12-01T13:00:40Z",
-  "link_run":       "https://github.com/caotv1512/project-demo/actions/runs/46651655891"
+  "nguoi_day":      "tungchien2k6",
+  "thoi_diem":      "09/12/2026 23:48:50",
+  "thoi_diem_iso":  "2026-12-09T16:48:50Z",
+  "link_run":       "https://github.com/tungchien2k6/project-demo/actions/runs/48353531211"
 }

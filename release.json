@@ -1,12 +1,12 @@
 {
   "moi_truong":     "release",
   "nhanh":          "release",
-  "commit":         "0a38d9bdd1c84945c96e0a59dcd15b815c6c5552",
-  "commit_ngan":    "0a38d9b",
+  "commit":         "9fcd49c9189bed9f337c6fde34b55536d377f4eb",
+  "commit_ngan":    "9fcd49c",
   "nhan_phien_ban": "stable",
   "cong":           "8103",
   "nguoi_day":      "tungchien2k6",
-  "thoi_diem":      "10/12/2026 09:16:46",
-  "thoi_diem_iso":  "2026-12-10T02:16:46Z",
-  "link_run":       "https://github.com/tungchien2k6/project-demo/actions/runs/48455054976"
+  "thoi_diem":      "10/12/2026 09:45:05",
+  "thoi_diem_iso":  "2026-12-10T02:45:05Z",
+  "link_run":       "https://github.com/tungchien2k6/project-demo/actions/runs/48458457356"
 }

@@ -1,0 +1,22 @@
+name: Test Docker Outside of Docker (DooD)
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  verify-docker:
+    runs-on: self-hosted
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Check Docker Daemon connection
+        run: |
+          docker info
+          docker ps
+
+      - name: Test Docker Build user-service
+        run: |
+          docker build -t user-service:ci-test ./quickbite-backend/user-service
